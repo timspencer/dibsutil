@@ -416,7 +416,7 @@ def main():
     # Core event details (Required)
     parser.add_argument("--type", required=True, help="Type of the event:  " + ", ".join(types))
     parser.add_argument("--start", required=True, dest="start_date", help="Start date/time (e.g., 2026-12-01T09:00:00)")
-    parser.add_argument("--category", required=True, help="Event category/type")
+    parser.add_argument("--category", required=True, help="Event category/type, like 18U, 10U, etc.")
     
     # Optional event details with sensible defaults
     parser.add_argument("--prefix", default="", help="Prefix for every entry")
